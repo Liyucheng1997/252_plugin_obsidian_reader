@@ -1,0 +1,9 @@
+{
+  "id": "word-voice-reader",
+  "name": "单词语音朗读 Word Voice Reader",
+  "version": "1.0.0",
+  "minAppVersion": "1.9.0",
+  "description": "鼠标悬停在 Bases 单词卡片上按快捷键（默认 L），用系统语音朗读该单词，根据笔记的「语言」属性自动选择发音语言。",
+  "author": "Yucheng",
+  "isDesktopOnly": false
+}
